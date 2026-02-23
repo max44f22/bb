@@ -1,0 +1,78 @@
+.pay-page{
+  min-height:100vh;
+  background:#f7f7f7;
+  padding-bottom:90px;
+  font-family:system-ui;
+}
+
+/* HEADER */
+.pay-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 16px;
+  background:#fff;
+  position:sticky;
+  top:0;
+}
+
+.pay-header h3{
+  font-size:15px;
+  font-weight:600;
+}
+
+.pay-back{
+
+ font-size: 15px;
+}
+
+/* LIST */
+.pay-list{
+  padding:14px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+/* CARD */
+.pay-card{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px;
+  border-radius:10px;
+  background:white;
+  border:2px solid transparent;
+  cursor:pointer;
+  transition:.2s;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  border: 2px solid lightgrey;
+}
+
+.pay-card.active{
+  border:2px solid #00a63e;
+  background:#f0fff6;
+}
+
+.pay-left{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:500;
+  font-size: 14px;
+}
+
+.pay-left img{
+  width:30px;
+  height:30px;
+  object-fit:contain;
+}
+
+/* RADIO */
+.pay-card input{
+  accent-color:#00a63e;
+  width:18px;
+  height:18px;
+}
+
+/* BUTTON */
